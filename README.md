@@ -1,78 +1,29 @@
-🐍 Neon Snake Game
+# RIFT RUNNER — Neon Survival
 
-A classic Snake game with a neon-inspired design, built using HTML, CSS, and JavaScript. Play directly in your browser and challenge yourself to beat your highest score.
+**A fast-paced, top-down browser survival game.** Move through a neon arena, dodge evolving enemy types and build your runner through upgrades between waves.
 
-🎮 Live Demo
+[▶ Play Rift Runner](https://sleelavinay.github.io/neon-snake-game/) · [Classic Snake (archived)](https://sleelavinay.github.io/neon-snake-game/classic-snake.html)
 
-"Play Neon Snake Game" (https://sleelavinay.github.io/neon-snake-game/)
+## Gameplay
 
-📸 Game Preview
+- Automatic targeting and firing; focus on movement and timing.
+- Escalating waves with drones, rushers, tanks and a boss every fifth wave.
+- Choose one of three randomized upgrades after each wave.
+- Dash to escape danger, collect shards and occasional health pickups.
+- Local high score, pause/resume, optional synthesized sound and mobile touch movement.
 
-"Neon Snake Game Preview" (Game-preview.jpg)
+| Action | Controls |
+| --- | --- |
+| Move | WASD, arrow keys, or drag inside the arena |
+| Dash | Space or on-screen DASH button |
+| Pause | P or Pause button |
 
-✨ Features
+## Run locally
 
-- 🎨 Neon-inspired visual design
-- 🐍 Classic Snake gameplay
-- ⌨️ Keyboard controls
-- 📱 On-screen controls for mobile devices
-- 👆 Touch and swipe controls
-- 📊 Live score tracking
-- 🏆 Best score saved using browser local storage
-- ⏸️ Pause and resume gameplay
-- 🔄 Restart and play again
-- 🌐 Runs directly in a web browser
+Open `index.html` in a modern browser. No dependencies, build steps or external assets required.
 
-🕹️ Controls
+Built with HTML5 Canvas, CSS and vanilla JavaScript. The previous Snake game is preserved at `classic-snake.html`.
 
-Action| Control
-Move| Arrow keys
-Pause / Resume| "P" key or on-screen button
-Mobile movement| On-screen buttons or swipe gestures
-Restart| Restart / Play Again button
+## Author
 
-🛠️ Technologies Used
-
-- HTML5 — Game structure
-- CSS3 — Styling and responsive layout
-- JavaScript — Game logic, controls, collision detection, and score tracking
-- Local Storage — Saves the best score in the browser
-
-🚀 Run Locally
-
-1. Clone this repository:
-   
-   git clone https://github.com/sleelavinay/neon-snake-game.git
-
-2. Open the project folder.
-
-3. Open "index.html" in a web browser.
-
-4. Start playing!
-
-No additional dependencies are required.
-
-🎯 Project Goals
-
-This project helped me practise JavaScript fundamentals, event handling, game loops, collision detection, DOM manipulation, responsive controls, and browser local storage.
-
-🔮 Future Improvements
-
-- Add difficulty levels.
-- Introduce additional game modes.
-- Improve animations and visual effects.
-- Add sound effects and background music.
-
-👨‍💻 Author
-
-Leela Vinay Sammeta
-
-Computer Science and Engineering student interested in game development and AI.
-
-- "GitHub Profile" (https://github.com/sleelavinay)
-- "Source Code" (https://github.com/sleelavinay/neon-snake-game)
-- "Play the Game" (https://sleelavinay.github.io/neon-snake-game/)
-
----
-
-Built as a learning project to practise web development and game programming.
+Leela Vinay Sammeta · [GitHub profile](https://github.com/sleelavinay)
