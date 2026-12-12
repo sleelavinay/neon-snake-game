@@ -2,7 +2,7 @@
 
 A colourful, top-down sci-fi survival arcade built with HTML5 Canvas, CSS and vanilla JavaScript.
 
-[**Launch the game**](https://sleelavinay.github.io/neon-snake-game/) · [Classic Snake archive](https://sleelavinay.github.io/neon-snake-game/classic-snake.html)
+[**Launch the game**](https://sleelavinay.github.io/neon-snake-game/) · [Play Neon Snake](https://sleelavinay.github.io/neon-snake-game/classic-snake.html)
 
 ## Choose your runner
 
@@ -14,7 +14,7 @@ A colourful, top-down sci-fi survival arcade built with HTML5 Canvas, CSS and va
 
 ## Explore four worlds
 
-Candy Nebula, Lagoon Drift, Solar Bloom and Aurora Garden rotate every two waves. Each features its own colourful nebula, ringed planet and arena palette.
+Ion Horizon, Emerald Deep, Amber Expanse and Violet Orbit rotate every two waves. Each features its own colourful nebula, ringed planet and arena palette.
 
 ## Gameplay
 
@@ -32,6 +32,6 @@ Candy Nebula, Lagoon Drift, Solar Bloom and Aurora Garden rotate every two waves
 | Pulse | Q / PULSE button |
 | Pause | P / Pause button |
 
-Open `index.html` in a modern browser to play locally. No build steps or external game assets required. The original Snake game remains at `classic-snake.html`.
+Open `index.html` in a modern browser to play locally. No build steps or external game assets required. The upgraded Neon Snake game is available at `classic-snake.html`, with Classic, Free edges and Maze modes, timed bonus stars and responsive controls. Both games support viewport-adaptive layouts and a full-screen button where supported by the browser.
 
 Leela Vinay Sammeta · [GitHub profile](https://github.com/sleelavinay)
