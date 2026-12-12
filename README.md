@@ -1,29 +1,28 @@
-# RIFT RUNNER — Neon Survival
+# RIFT RUNNER // ECLIPSE
 
-**A fast-paced, top-down browser survival game.** Move through a neon arena, dodge evolving enemy types and build your runner through upgrades between waves.
+A neon sci-fi arena survival game built with HTML5 Canvas, CSS and vanilla JavaScript.
 
-[▶ Play Rift Runner](https://sleelavinay.github.io/neon-snake-game/) · [Classic Snake (archived)](https://sleelavinay.github.io/neon-snake-game/classic-snake.html)
+[**Launch the game**](https://sleelavinay.github.io/neon-snake-game/) · [Classic Snake archive](https://sleelavinay.github.io/neon-snake-game/classic-snake.html)
 
-## Gameplay
+## Eclipse edition
 
-- Automatic targeting and firing; focus on movement and timing.
-- Escalating waves with drones, rushers, tanks and a boss every fifth wave.
-- Choose one of three randomized upgrades after each wave.
-- Dash to escape danger, collect shards and occasional health pickups.
-- Local high score, pause/resume, optional synthesized sound and mobile touch movement.
+- Three difficulty modes: Explorer, Runner and Nightmare.
+- Automatic shooting, five enemy types and increasingly aggressive boss volleys every fifth wave.
+- Dash to escape danger; use the pulse shockwave to damage nearby enemies and clear hostile projectiles.
+- Chain kills for a score multiplier up to 8×; taking damage breaks the combo.
+- Choose randomized upgrades after each wave and collect health pickups.
+- Neon trails, expanding shockwaves, floating score feedback and sector announcements.
+- Optional synthesized audio, local high score, pause/resume and touch controls.
 
-| Action | Controls |
+| Action | Control |
 | --- | --- |
-| Move | WASD, arrow keys, or drag inside the arena |
-| Dash | Space or on-screen DASH button |
-| Pause | P or Pause button |
+| Move | WASD / arrow keys / drag in arena |
+| Dash | Space / DASH button |
+| Pulse | Q / PULSE button |
+| Pause | P / Pause button |
 
 ## Run locally
 
-Open `index.html` in a modern browser. No dependencies, build steps or external assets required.
-
-Built with HTML5 Canvas, CSS and vanilla JavaScript. The previous Snake game is preserved at `classic-snake.html`.
-
-## Author
+Open `index.html` in a modern browser. No dependencies or build steps. The original Snake game is preserved at `classic-snake.html`.
 
 Leela Vinay Sammeta · [GitHub profile](https://github.com/sleelavinay)
